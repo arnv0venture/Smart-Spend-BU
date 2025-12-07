@@ -1,0 +1,30 @@
+[
+    {
+        "id": "64020946-89f5-4d3f-93c8-108946118300",
+        "date": "2025-12-08",
+        "amount": 78.0,
+        "category": "loq",
+        "description": "hh"
+    },
+    {
+        "id": "0fcdfca0-8dc0-469c-9aec-efaba79c6092",
+        "date": "2025-12-08",
+        "amount": 55.0,
+        "category": "Food",
+        "description": "Atta Masala Maggi (Nescafe)"
+    },
+    {
+        "id": "0da5b82e-7cd3-4b86-aea7-7f43e606a943",
+        "date": "2025-12-08",
+        "amount": 60.0,
+        "category": "Food",
+        "description": "Butter Double Masala Maggi (Nescafe)"
+    },
+    {
+        "id": "3c8d86ac-6cdb-420c-aa76-f85bc81196c1",
+        "date": "2025-12-08",
+        "amount": 120.0,
+        "category": "Food",
+        "description": "Cheese Paneer Dosa (Southern Stories)"
+    }
+]
