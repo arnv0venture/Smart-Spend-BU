@@ -398,6 +398,7 @@ class ExpenseApp(tk.Tk):
             self.refresh_all_data()
             messagebox.showinfo("Success", f"Monthly budget set to ₹{self.monthly_budget:.2f}", parent=self)
 
+    
     def add_expense_gui(self):
         try:
             amount = float(self.amount_entry.get())
